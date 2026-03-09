@@ -41,7 +41,3 @@ test('notification',async({browser})=>{
     console.log(result);
     // context.clearPermissions()
 });
-
-test('upload',async({page})=>{
-    
-})
